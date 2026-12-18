@@ -3,7 +3,7 @@
 
 <div align="center">
 
-  <h1>Geovana Nogueira Mayer</h1>
+  <h1>Geovana Mayer</h1>
 
   <h3>Software Developer | Data & BI Analyst</h3>
 
